@@ -2,7 +2,7 @@
   <img src="./ascii-portrait.png" width="700" alt="Harshith ASCII Portrait">
 </p>
 
-<h1 align="center">Hi there, I'm Harshith 👋</h1>
+<h1 align="center">Hi there, I'm Harshith Gowda 👋</h1>
  🎓 CSE (Data Science) Student | 2nd Year at BIT
 
 I'm a Computer Science and Engineering (Data Science) student interested in **Software Development, Data Science, and Problem Solving**.
