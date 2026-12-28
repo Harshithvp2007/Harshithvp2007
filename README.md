@@ -28,7 +28,7 @@ I'm a Computer Science and Engineering (Data Science) student interested in **So
 
 * 💼 LinkedIn: https://www.linkedin.com/in/harshith-v-p-3a39363b7
 * 🧑‍💻 LeetCode: https://leetcode.com/u/Harshith360 
-* 🐙 GitHub: https://github.com/Harshithgowda2007 
+* 🐙 GitHub: https://github.com/Harshithvp2007 
 ---
 
 ⭐ Thanks for visiting my profile!
